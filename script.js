@@ -1,0 +1,1 @@
+const f=document.getElementById('filter');if(f)f.addEventListener('change',()=>document.querySelectorAll('.article-card').forEach(c=>c.hidden=f.value!=='all'&&c.dataset.category!==f.value));document.querySelectorAll('[data-filter]').forEach(a=>a.addEventListener('click',()=>{if(f){f.value=a.dataset.filter;f.dispatchEvent(new Event('change'))}}));
